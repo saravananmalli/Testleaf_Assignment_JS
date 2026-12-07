@@ -1,13 +1,17 @@
 function primeNumber(){
     let prime = [];
-    for(let i=1; i<=100; i++){
-       for(let j = 2; j <=i; j++){
-        if(j%i ==0){
-           
-            prime.push(j).join(',');
-            console.log(prime); 
+    for(let i=2; i<=100; i++){
+        let isPrime = true;
+        for(let j=2; j<i; j++){
+            if(i%j === 0){
+                isPrime = false;
+                break;
+            }
         }
-       } 
+        if(isPrime){
+            prime.push(i);
+        }
     }
+    console.log(prime.join(','));
 }
 primeNumber()

@@ -7,7 +7,7 @@ function reverceString(name){
     }
     
 
-    if(str === revname){
+    if(name === revname){
        console.log('Printing same name')
     }else{
         console.log(revname);
